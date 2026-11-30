@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ندا رضایی | مهندس فول‌استک</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#aaa;--accent:#fff;--border:#2a2a2a;--card:#111}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555;--accent:#000;--border:#e5e5e5;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma,"Vazirmatn",sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+.container{max-width:1000px;margin:auto;padding:1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+nav a{color:var(--fg);text-decoration:none;margin-right:1.5rem;font-size:0.95rem}
+.hero{padding:5rem 0 3rem;text-align:center}
+.hero h1{font-size:3rem;font-weight:700;margin-bottom:0.5rem}
+.hero .role{font-size:1.3rem;color:var(--muted);margin-bottom:1.5rem}
+.section{margin:3rem 0}
+.section h2{font-size:1.8rem;margin-bottom:1.5rem;border-bottom:1px solid var(--border);padding-bottom:0.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem}
+.skills{display:flex;flex-wrap:wrap;gap:0.6rem}
+.skill{border:1px solid var(--border);padding:0.4rem 0.9rem;border-radius:20px;font-size:0.9rem}
+.btn{background:var(--accent);color:var(--bg);padding:0.9rem 1.8rem;text-decoration:none;border-radius:8px;font-weight:600;display:inline-block}
+.toggle{background:none;border:1px solid var(--border);color:inherit;padding:0.5rem 1rem;border-radius:6px;cursor:pointer}
+footer{text-align:center;padding:2rem 0;color:var(--muted);border-top:1px solid var(--border);margin-top:3rem}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>ندا رضایی</strong>
+<nav>
+<a href="#about">درباره</a>
+<a href="#skills">مهارت‌ها</a>
+<a href="#projects">پروژه‌ها</a>
+<a href="#contact">تماس</a>
+</nav>
+<button class="toggle" id="theme">تم روشن</button>
+</header>
+<section class="hero">
+<h1>ندا رضایی</h1>
+<p class="role">مهندس فول‌استک • TypeScript • React • Node.js</p>
+<p>ساخت محصولات اولیه‌پذیر و قابل مقیاس برای تیم‌های فنی ایرانی</p>
+<a href="#contact" class="btn" style="margin-top:1.5rem">تماس با من</a>
+</section>
+<section id="about" class="section">
+<h2>درباره من</h2>
+<p>بیش از ۵ سال تجربه در طراحی و پیاده‌سازی سیستم‌های وب. علاقه‌مند به کد تمیز، معماری قابل نگهداری و تجربه کاربری عالی.</p>
+</section>
+<section id="skills" class="section">
+<h2>مهارت‌ها</h2>
+<div class="skills">
+<span class="skill">React</span><span class="skill">Next.js</span><span class="skill">TypeScript</span><span class="skill">Node.js</span><span class="skill">PostgreSQL</span><span class="skill">Tailwind</span><span class="skill">Docker</span><span class="skill">Git</span>
+</div>
+</section>
+<section id="projects" class="section">
+<h2>پروژه‌های برجسته</h2>
+<div class="grid">
+<div class="card"><h3>داشبورد تحلیل فروش</h3><p>سیستم واقعی برای تیم فروش با React و Node</p></div>
+<div class="card"><h3>پلتفرم آموزشی</h3><p>لندینگ و پنل مدیریت دوره با Next.js</p></div>
+<div class="card"><h3>اپ مالی شخصی</h3><p>ترکینگ هزینه با TypeScript و PWA</p></div>
+</div>
+</section>
+<section id="contact" class="section">
+<h2>تماس</h2>
+<p>ایمیل: neda@example.com<br>لینکدین: linkedin.com/in/neda-rezaei<br>گیت‌هاب: github.com/neda-rezaei</p>
+<a href="mailto:neda@example.com" class="btn">ارسال ایمیل</a>
+</section>
+<footer>&copy; ۱۴۰۵ ندا رضایی — تهران</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تم تیره':'تم روشن'};
+</script>
+</body>
+</html>
